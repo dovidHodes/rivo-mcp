@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Rivo's cream R is drawn as a path to render without fonts. -->
+  <circle cx="32" cy="32" r="32" fill="#135b42"/>
+  <path fill="#fdfcf7" fill-rule="evenodd" d="M24 18h11c5.5 0 9 3.3 9 8.5 0 3.8-1.8 6.5-4.9 7.7L45 46h-6.8l-5.3-11H30v11h-6V18Zm6 6v5h4.8c2.1 0 3.2-.9 3.2-2.5S36.9 24 34.8 24H30Z"/>
+</svg>

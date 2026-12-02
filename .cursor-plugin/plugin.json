@@ -1,0 +1,14 @@
+{
+  "name": "rivo-edi",
+  "description": "Simple, self-serve EDI: inspect orders, validate maps, and prepare documents.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Rivo",
+    "email": "support@rivoedi.com"
+  },
+  "homepage": "https://rivoedi.com/mcp",
+  "repository": "https://github.com/dovidHodes/rivo-mcp",
+  "license": "MIT",
+  "keywords": ["edi", "mcp", "erp", "b2b", "rivo"],
+  "logo": "assets/logo.png"
+}

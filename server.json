@@ -1,0 +1,40 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.rivoedi/rivo",
+  "title": "Rivo EDI",
+  "description": "Simple, self-serve EDI: inspect orders, validate maps, and prepare documents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://rivoedi.com/mcp",
+  "repository": {
+    "url": "https://github.com/dovidHodes/rivo-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://rivoedi.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://rivoedi.com/icon-48.png",
+      "mimeType": "image/png",
+      "sizes": ["48x48"]
+    },
+    {
+      "src": "https://rivoedi.com/icon-96.png",
+      "mimeType": "image/png",
+      "sizes": ["96x96"]
+    },
+    {
+      "src": "https://rivoedi.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rivoedi.com/api/mcp"
+    }
+  ]
+}

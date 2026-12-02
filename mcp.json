@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "rivo-edi": {
+      "url": "https://rivoedi.com/api/mcp"
+    }
+  }
+}

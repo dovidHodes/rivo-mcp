@@ -1,0 +1,13 @@
+{
+  "identifier": "rivo-edi",
+  "name": "Rivo EDI",
+  "version": "1.0.0",
+  "description": "Simple, self-serve EDI: inspect orders, validate maps, and prepare documents.",
+  "homepage": "https://rivoedi.com/mcp",
+  "author": "Rivo",
+  "authorUrl": "https://rivoedi.com",
+  "cloudEndpoint": "https://rivoedi.com/api/mcp",
+  "icon": "https://rivoedi.com/icon-192.png",
+  "tags": ["edi", "erp", "b2b"],
+  "category": "developer"
+}
